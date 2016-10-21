@@ -3,3 +3,5 @@ This week we had our first meeting. Next week we plan to have our problem statem
 
 **Jason Klindtworth:**
 We are still learning about what this project will entail. We had our first meeting this week with last years rocket team and they got us a lot of good information about the project. We were told that they would provide data models and telemetry from last year and we can use that data to start brainstorming the code and seeing what we might need in the future.
+
+**Layne Nolli**
