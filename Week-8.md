@@ -1,7 +1,7 @@
-Josh Asher:
+**Josh Asher:**
 
 
-Jason Klindtworth:
+**Jason Klindtworth:**
 
 
-Layne Nolli:
+**Layne Nolli:**
