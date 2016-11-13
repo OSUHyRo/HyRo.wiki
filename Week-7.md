@@ -5,3 +5,4 @@ Jason Klindtworth:
 
 
 Layne Nolli:
+Still no real code-work on the project, just documentation updates and revisions. Got the req doc signed and submitted. TA meetings are going swimmingly as the team as a whole is on track and capable. We divided up the tech doc components and are working on our individual portions of that for submission on monday. The team meetings are a little on the mechanical technical side and aren't -SUPER- helpful for us CS students, but it is good listening to get a comprehensive understanding of the project.
