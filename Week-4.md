@@ -6,3 +6,4 @@ This week we made a lot of progress in discovering what exactly the requirement 
 Other then that we have been working very well together and I am excited to see how this project progresses in the coming months.
 
 **Layne Nolli:**
+Got a much clearer idea of our purpose on the rocket team. Finished the problem statement edits and refinement. Took the problem statement document to Dr Squires for a signature and review. Got better acquainted with each other as a team and set up a time to meet the TA for regular meetings.
