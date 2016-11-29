@@ -5,7 +5,7 @@ This week we worked together to improve upon the ruff draft of the requirements 
 
 
 **Jason Klindtworth:**
-
+We had a lot of trouble with the Requirements document. Especially getting it to look and flow like the IEEE839 template. Overall out project is off to a slow start, this is mainly because of the lack of involvement from the other teams that are going to be starting the project in the winter. We are in planning mode, but the planning can only go so far when we don't know exactly what we are going to be doing or supporting as those requirements will be decided at a later date by the project leads
 
 **Layne Nolli:**
 Worked on final edits and revisions for the Req Doc. Had an issue with proofreading merge in github failing. Document is largely complete barring some specifics about implementation that require the ECE and ME teams to have some input. Feeling good about the document as-is though it will need a few final revisions when we have more information about the project specifics beyond our control.
