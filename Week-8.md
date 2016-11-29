@@ -3,6 +3,6 @@ This week we got the git hub repository into directories and added some git igno
 
 
 **Jason Klindtworth:**
-
+We have been working on the design document as well as preparing for the upcoming presentation. There is a lot of formatting and data gathering required for this document before the end of the term and the general feeling for the groups is, "I hope we have enough time." I do not have a whole lot of time this week because I will be out of town for a lot of it because of Thanks Giving and visiting family, but I hope to catch back up over the weekend.
 
 **Layne Nolli:**
