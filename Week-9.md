@@ -5,3 +5,4 @@ After finishing our tech review we have been working on our design document. Thi
 This week we started really working on the design document. We were short on time because of the holiday so not a whole lot of work got done. I had some time to look over the IEEE document and a couple of examples of design documents that Josh found, and that will give us a pretty good baseline for how we should structure our own document. We will work on it more next week after Thanksgiving.
 
 **Layne Nolli:**
+Thanksgiving break was hard to coordinate much work on the project, but post-break we all came together and buckled down to finish work on the design document. The IEEE document was a constant challenge to understand. Weekly group and TA meetings were cancelled over thanksgiving as well but that didn't end up slowing us down much. Communication with the ECE has stepped up and we will be working very closely with them to satify our hardware and software component requirements.
